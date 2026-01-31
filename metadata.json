@@ -1,0 +1,5 @@
+{
+  "name": "QuickBuzz: Professional Quiz Buzzer System",
+  "description": "A high-performance, real-time quiz buzzer system designed for LAN-based inter-college events. Features team registration, participant selection, and an admin host view.",
+  "requestFramePermissions": []
+}
